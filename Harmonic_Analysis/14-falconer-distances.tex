@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{14}{Harmonic Analysis}{073}{The Falconer distance conjecture}
+Let $d\ge 2$ be an integer and let $E\subset\R^d$ be compact.
+Its distance set consists of the lengths of all line segments with
+both endpoints in $E$,
+\[
+ \Delta(E)=\big\{\|x-y\|_2:x,y\in E\big\}\subset[0,\infty).
+\]
+Here $\|\cdot\|_2$ denotes the Euclidean norm. Both endpoints vary
+independently over $E$.
+
+Write $\dim_{\mathrm H} E$ for the Hausdorff dimension of $E$ and
+$\mathcal L^1$ for Lebesgue measure on the real line.
+
+\task Prove that every such compact set satisfies
+\[
+ \dim_{\mathrm H} E>\frac d2
+ \quad\Longrightarrow\quad
+ \mathcal L^1\big(\Delta(E)\big)>0.
+\]
+
+\textit{Planar case.} When $d=2$, the threshold is $1$. Thus even
+a compact planar set of area zero must determine a set of distances
+of positive length if its Hausdorff dimension is strictly greater
+than one.
+\end{document}

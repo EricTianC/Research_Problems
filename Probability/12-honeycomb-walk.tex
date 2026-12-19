@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{12}{Probability}{237}{The diameter exponent for self-avoiding walks on the honeycomb lattice}
+Embed the honeycomb lattice in $\R^2$ as the edges of a regular
+hexagonal tiling with unit side length. Fix a starting vertex $v_0$.
+
+For each $n\ge 1$, let $\mathcal W_n$ consist of all sequences
+$(v_0,v_1,\ldots,v_n)$ of lattice vertices such that consecutive
+vertices are adjacent and no vertex occurs twice. Choose a walk
+uniformly from this finite set, so that each walk has probability
+$1/|\mathcal W_n|$.
+
+Define its Euclidean diameter by
+\[
+ D_n=\max_{0\le i,j\le n}\|v_i-v_j\|_2.
+\]
+The maximum ranges over all pairs of visited vertices, including
+pairs for which both vertices lie strictly between the endpoints.
+
+\task Prove that for every $\varepsilon>0$,
+\[
+ \lim_{n\to\infty}\Prob\!\left(
+ n^{3/4-\varepsilon}\le D_n\le n^{3/4+\varepsilon}
+ \right)=1.
+\]
+Equivalently, show that $\log D_n/\log n$ converges in probability
+to $3/4$ under the uniform laws on $\mathcal W_n$.
+\end{document}

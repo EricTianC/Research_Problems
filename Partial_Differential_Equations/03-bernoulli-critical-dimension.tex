@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{03}{Partial Differential Equations}{367}{The critical dimension for the one-phase~Bernoulli problem}
+Let $u\in H^1_{\mathrm{loc}}(\R^n)$ be nonnegative. For each open ball
+$B\subset\R^n$, define
+\[
+ J(u;B)=\int_B\big(|\nabla u|^2+\mathbf 1_{\{u>0\}}\big)\dd x.
+\]
+The second term measures the volume of the portion of $B$ where $u$
+is positive.
+
+Call $u$ a \emph{global minimizer} if, for every ball $B$ and every
+nonnegative $w\in H^1(B)$ with $w-u\in H_0^1(B)$,
+\[
+ J(u;B)\le J(w;B).
+\]
+The condition on $w-u$ fixes the boundary trace on $\partial B$.
+A minimizer is \emph{one-homogeneous} if $u(tx)=t\,u(x)$ for every
+$t>0$.
+
+\task Prove that $7$ is the least dimension in which a nonzero
+one-homogeneous global minimizer can fail to be a half-space solution.
+
+\textit{Lower dimensions.} For $1\le n\le 6$, show that every such
+nonzero minimizer has the form
+\[
+ u(x)=\max\{x\cdot\nu,0\}\qquad\text{for some }\nu\in\R^n,\quad |\nu|=1.
+\]
+\textit{Dimension seven.} Show that in $\R^7$ there exists a nonzero
+one-homogeneous global minimizer outside this family.
+\end{document}

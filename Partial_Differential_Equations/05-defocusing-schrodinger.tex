@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{05}{Partial Differential Equations}{371}{Stable blow-up for the defocusing nonlinear Schrödinger equation}
+On the twelve-dimensional torus $\T^{12}$ consider the equation
+\[
+ i\partial_t u+\Delta u=|u|^{p-1}u,\qquad u(0,x)=u_0(x),
+\]
+where $u$ is complex-valued and $p>1$ is an odd integer.
+
+For $u_0\in H^k(\T^{12})$, write $T_+(u_0)$ for the maximal forward
+existence time of the solution in $H^k$. Finite-time blow-up means that
+the solution cannot be continued in this space beyond some finite
+positive time.
+
+\task Prove that for some sufficiently large odd integer $p$ and
+some $k>8$, there exists a nonempty open set $U\subset H^k(\T^{12})$
+such that
+\[
+ 0<T_+(u_0)<\infty\qquad\text{for every }u_0\in U.
+\]
+
+The openness is in the $H^k$ norm. In particular, for each $u_0\in U$
+there must be a radius $\delta>0$ such that
+\[
+ \|\widetilde u_0-u_0\|_{H^k}<\delta
+ \quad\Longrightarrow\quad T_+(\widetilde u_0)<\infty.
+\]
+The blow-up time may depend on the perturbed initial datum.
+\end{document}

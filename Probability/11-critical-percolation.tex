@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{11}{Probability}{213}{Infinite clusters at criticality}
+Let $G=(V,E)$ be an infinite, connected, locally finite graph.
+Assume $G$ is \emph{quasi-transitive}, meaning that its automorphism
+group has only finitely many orbits on $V$.
+
+In Bernoulli bond percolation with parameter $p\in[0,1]$, each edge
+is independently declared open with probability $p$ and closed
+otherwise. Write $\Prob_p$ for this probability law and $C(o)$ for
+the set of vertices reachable from a fixed vertex $o$ by open paths.
+
+Define the percolation probability and critical parameter by
+\[
+ \theta(p)=\Prob_p\big(|C(o)|=\infty\big),\qquad
+ p_c=\inf\{p\in[0,1]:\theta(p)>0\}.
+\]
+
+\task Assuming $p_c<1$, prove that
+\[
+ \theta(p_c)=0.
+\]
+Equivalently, prove that almost surely every open cluster is finite at
+the critical parameter.
+
+An important special case is the cubic lattice $\Z^3$ with edges
+between nearest neighbors.
+\end{document}

@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{01}{Partial Differential Equations}{362}{Global regularity for the relativistic Vlasov–Maxwell system}
+Consider a single species of particles in three space dimensions. Let
+$f(t,x,v)$ be the phase-space density, where $x,v\in\R^3$ denote position
+and momentum. Define the velocity, charge density and current by
+\[
+ \widehat v=\frac{v}{\sqrt{1+|v|^2}},\qquad
+ \rho=\int_{\R^3}f\dd v,\qquad
+ j=\int_{\R^3}\widehat v f\dd v.
+\]
+The distribution and the electromagnetic fields $E(t,x)$ and $B(t,x)$ obey
+\[
+ \begin{aligned}
+ \partial_t f+\widehat v\cdot\nabla_x f
+       +(E+\widehat v\times B)\cdot\nabla_v f &=0,\\
+ \partial_t E-\nabla_x\times B &=-j,\\
+ \partial_t B+\nabla_x\times E &=0.
+ \end{aligned}
+\]
+Assume $0\le f_0\in C_c^\infty(\R^6)$. The initial fields $E_0,B_0$ are
+smooth, have bounded derivatives of every order and satisfy
+\[
+ \int_{\R^3} (|E_0|^2+|B_0|^2)\dd x<\infty.
+\]
+Impose the constraints
+\[
+ \nabla_x\cdot E_0=\int_{\R^3} f_0(x,v)\dd v,\qquad
+ \nabla_x\cdot B_0=0.
+\]
+\task Prove that every such initial triple $(f_0,E_0,B_0)$ gives rise
+to a unique smooth solution $(f,E,B)$ for all $t\ge 0$.
+\end{document}

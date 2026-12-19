@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{19}{Extremal Graph Theory}{161}{Sidorenko’s conjecture}
+Let $H$ and $G$ be finite simple graphs with $|V(G)|\ge1$.
+A graph homomorphism from $H$ to $G$ is a map
+$\varphi:V(H)\to V(G)$ such that
+\[
+ \{u,v\}\in E(H)\quad\Longrightarrow\quad
+ \{\varphi(u),\varphi(v)\}\in E(G).
+\]
+Different vertices of $H$ may have the same image. Write
+$\operatorname{hom}(H,G)$ for the number of such maps.
+
+The homomorphism density is
+\[
+ t(H,G)=\frac{\operatorname{hom}(H,G)}{|V(G)|^{|V(H)|}}.
+\]
+It is the probability that a map chosen by sending each vertex of
+$H$ independently and uniformly into $V(G)$ preserves every edge.
+
+Let $K_2$ be the graph consisting of one edge and its two endpoints.
+Then
+\[
+ t(K_2,G)=\frac{2|E(G)|}{|V(G)|^2}.
+\]
+
+\task Decide whether every bipartite graph $H$ satisfies
+\[
+ t(H,G)\ge t(K_2,G)^{|E(H)|}
+\]
+for every graph $G$ as above. Prove the inequality in full generality
+or construct a specific bipartite $H$ and a graph $G$ that violate it.
+For an edgeless $H$, the right-hand side is interpreted as $1$.
+\end{document}

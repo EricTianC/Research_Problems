@@ -1,0 +1,28 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{16}{Convex Geometry}{087}{Mahler’s volume product conjecture}
+Let $K\subset\R^n$ be a compact convex set with nonempty interior,
+where $n\ge 1$. Write $|K|$ for its $n$-dimensional Lebesgue volume.
+For a convex body $L$ containing the origin in its interior, define its
+polar body by
+\[
+ L^\circ=\left\{y\in\R^n:\sup_{x\in L} x\cdot y\le 1\right\}.
+\]
+
+\task[Symmetric case] Suppose $K=-K$. Prove the sharp lower bound
+\[
+ |K|\,|K^\circ|\ge \frac{4^n}{n!}.
+\]
+The cube $[-1,1]^n$ and its polar, the cross-polytope
+$\{x:\sum_{i=1}^n |x_i|\le1\}$, both attain equality.
+
+\task[General case] For each $z\in\operatorname{int}K$, the translate
+$K-z=\{x-z:x\in K\}$ contains the origin in its interior. Prove that
+\[
+ \inf_{z\in\operatorname{int}K}|K|\,\big|(K-z)^\circ\big|
+ \ge \frac{(n+1)^{n+1}}{(n!)^2}.
+\]
+The lower bound in this case is attained by an $n$-dimensional
+simplex.
+\end{document}

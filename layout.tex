@@ -1,0 +1,31 @@
+\RequirePackage[paperwidth=170mm,paperheight=220mm,
+  left=19mm,right=19mm,top=16mm,bottom=15mm]{geometry}
+\RequirePackage[T1]{fontenc}
+\RequirePackage{amsmath}
+\RequirePackage{newtxtext,newtxmath}
+\RequirePackage{microtype}
+\RequirePackage[hidelinks,unicode]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.09}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathbb T}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\task}[1][Problem]{\par\addvspace{10pt}\textbf{#1.}\enspace\ignorespaces}
+\newcommand{\sheet}[4]{%
+  \hypersetup{pdftitle={#4},pdfsubject={#2, Problem #1 (OpenAI #3)}}%
+  \gdef\sourceid{#3}%
+  {\small\textsc{#2}\hfill Problem #1\par}
+  \vspace{1pt}\hrule height .45pt
+  \vspace{12pt}
+  {\raggedright\fontsize{18}{21}\selectfont\bfseries #4\par}
+  \vspace{6pt}\ignorespaces}
+\AtEndDocument{%
+  \par\vspace{10pt}\vfill
+  \hrule height .3pt\vspace{4pt}
+  {\footnotesize\href{https://github.com/openai/math/blob/main/CONTENTS.md}{OpenAI Math}%
+  \hfill\href{https://github.com/openai/math/blob/main/lean/docs/\sourceid.md}%
+  {Problem \#\sourceid\enspace$\cdot$\enspace Lean documentation}\par}}

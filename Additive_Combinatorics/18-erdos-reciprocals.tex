@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\begin{document}
+\sheet{18}{Additive Combinatorics}{159}{The Erd\H{o}s conjecture on sums of reciprocals}
+Let $A\subseteq\{1,2,3,\ldots\}$ be a set of positive integers whose
+reciprocals have divergent sum,
+\[
+ \sum_{a\in A}\frac1a=\infty.
+\]
+Equivalently, the finite sums $\sum_{a\in A,\,a\le X}1/a$ are unbounded
+as $X\to\infty$.
+
+\task Prove that $A$ contains arithmetic progressions of every
+finite length. More precisely, for each integer $k\ge3$, find
+positive integers $a$ and $d$ such that
+\[
+ \{a+jd:0\le j\le k-1,\ j\in\Z\}\subseteq A.
+\]
+The starting term $a$ and the common difference $d$ may depend on
+$k$. The condition $d>0$ ensures that the $k$ terms are distinct.
+
+Divergence of the reciprocal sum is the only size assumption.
+In particular, the conclusion must also hold when $A$ has natural
+density zero, meaning that
+\[
+ \lim_{N\to\infty}\frac{|A\cap\{1,\ldots,N\}|}{N}=0.
+\]
+The set of primes is an example of a set with both properties.
+\end{document}
