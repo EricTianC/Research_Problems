@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-symmetric-Mahler-conjecture-and-its-equality-cases-September-22-2026/paper.pdf}
+\begin{document}
+\sheet{14}{Convex Geometry}{087}{The symmetric Mahler conjecture}
+Let $K\subset\R^n$ be a compact convex set with nonempty interior,
+symmetric about the origin. Define the polar body and volume product by
+\[
+ K^\circ=\{y\in\R^n:x\cdot y\le1\ \text{for all }x\in K\},
+ \qquad M(K)=|K|\,|K^\circ|.
+\]
+Here $|\cdot|$ denotes $n$-dimensional Lebesgue volume.
+
+\task[Sharp bound] Prove that for every $n\ge1$ and every such $K$,
+\[
+ M(K)\ge\frac{4^n}{n!}.
+\]
+
+\task[Equality cases] Start with the segment $[-1,1]$ in dimension
+one. Given bodies $A\subset\R^p$ and $B\subset\R^q$ already constructed,
+form either of the following bodies in $\R^{p+q}$,
+\[
+ A\times B,\qquad
+ \operatorname{conv}\big((A\times\{0\})\cup(\{0\}\times B)\big).
+\]
+A body obtained by finitely many such steps is a Hanner polytope.
+
+Show that equality holds exactly when $K$ is the image of a Hanner
+polytope under an invertible linear map. The cube and its polar
+are two examples.
+\end{document}

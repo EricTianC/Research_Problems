@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026/sharp-one-dimensional-lieb-thirring-inequalities-matrix-potentials.pdf}
+\begin{document}
+\sheet{17}{Spectral Theory}{262}{Equality in the one-dimensional matrix~Lieb–Thirring inequality}
+Fix $m\ge1$ and $1/2<\gamma<3/2$. Put $p=\gamma+1/2$. Let
+$W:\R\to\mathbb C^{m\times m}$ be measurable, Hermitian and positive
+semidefinite, with $\int_\R\operatorname{tr}(W^p)\dd x<\infty$.
+Use the ordinary matrix trace and spectral powers.
+
+On $L^2(\R;\mathbb C^m)$ define $H_W=-d^2/dx^2-W$ by the quadratic form
+\[
+ h_W[\psi]=\int_\R\big(\|\psi'(x)\|^2-
+ \langle\psi(x),W(x)\psi(x)\rangle\big)\dd x,
+ \qquad \psi\in H^1(\R;\mathbb C^m).
+\]
+Write $\lambda_j$ for its negative eigenvalues with multiplicities.
+
+\task Prove the sharp bound
+\[
+ \sum_{\lambda_j<0}|\lambda_j|^\gamma
+ \le C_\gamma\int_\R\operatorname{tr}(W(x)^p)\dd x,\qquad
+ C_\gamma=\left(\frac{\gamma-1/2}{\gamma+1/2}\right)^{\gamma-1/2}
+ \frac{\Gamma(\gamma+1)}{\sqrt\pi\,\Gamma(\gamma+3/2)}.
+\]
+Classify all equality cases. More precisely, put $r=(\gamma-1/2)^{-1}$
+and show that equality holds exactly when, almost everywhere,
+\[
+ \begin{aligned}
+ W(x)&=U\operatorname{diag}(w_1(x),\ldots,w_k(x),0,\ldots,0)U^*,\\
+ w_j(x)&=(r+1)a_j^2\operatorname{sech}^2\!\big(r a_j(x-x_j)\big).
+ \end{aligned}
+\]
+Here $0\le k\le m$, the scales $a_j>0$ and centers $x_j\in\R$
+may vary independently, and the unitary matrix $U$ must be independent
+of $x$. The case $k=0$ gives the zero potential.
+\end{document}

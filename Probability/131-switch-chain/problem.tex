@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Polynomial-Mixing-of-the-Switch-Chain-for-Every-Graphical-Degree-Sequence-September-25-2026/main.pdf}
+\begin{document}
+\sheet{10}{Markov Chains}{131}{Mixing of the switch chain for prescribed degrees}
+Fix $n\ge4$ and a vector $d=(d_1,\ldots,d_n)$ for which the set
+$\Omega_d$ of simple undirected graphs on $[n]$ with degrees
+$\deg(i)=d_i$ is nonempty. Write $\pi_d$ for the uniform distribution
+on these labeled graphs.
+
+Starting from any $G\in\Omega_d$, perform the following random step.
+With probability $1/2$, stay at $G$. Otherwise choose four vertices
+uniformly as an unordered set $S$. The complete graph on $S$ has
+three perfect matchings. Choose an ordered pair $(F,F')$ of distinct
+matchings uniformly among the six possibilities.
+
+If both edges of $F$ are present and both edges of $F'$ are absent,
+remove $F$ and insert $F'$. In all other cases leave the graph
+unchanged. This switch preserves each labeled degree.
+
+Let $P_d$ be the transition matrix. For probability laws on $\Omega_d$
+use the total variation distance
+\[
+ \|\mu-\nu\|_{\mathrm{TV}}
+ =\frac12\sum_{G\in\Omega_d}|\mu(G)-\nu(G)|.
+\]
+
+\task Prove a polynomial mixing bound uniform in the degree vector.
+Specifically, show that
+\[
+ \min\left\{t\in\Z_{\ge0}:
+ \max_{G\in\Omega_d}\|P_d^t(G,\cdot)-\pi_d\|_{\mathrm{TV}}
+ \le\tfrac14\right\}\le 2n^8.
+\]
+\end{document}

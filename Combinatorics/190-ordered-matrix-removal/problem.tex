@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Polynomial-removal-fails-for-ordered-binary-matrices-September-25-2026/paper.pdf}
+\begin{document}
+\sheet{01}{Extremal Combinatorics}{190}{Removal bounds for ordered binary matrices}
+Let $H$ be a fixed $k\times k$ matrix with entries in $\{0,1\}$.
+An ordered copy of $H$ in an $n\times n$ binary matrix $A$ consists
+of two increasing sequences of indices
+\[
+ 1\le r_1<\cdots<r_k\le n,\qquad 1\le c_1<\cdots<c_k\le n
+\]
+such that $A_{r_i,c_j}=H_{ij}$ for every $i,j$. Thus both zero and
+one entries must match. Let $N_H(A)$ count these pairs of sequences.
+
+Call $B$ free of $H$ if $N_H(B)=0$. Measure the distance to this
+property by the smallest fraction of entries that must be flipped,
+\[
+ d_H(A)=\frac{1}{n^2}\min_{B:\,N_H(B)=0}
+ \big|\{(i,j):A_{ij}\ne B_{ij}\}\big|.
+\]
+Here $B$ ranges over binary matrices of the same size as $A$.
+
+\task Construct a single $66\times66$ pattern $H$ for which no
+polynomial removal bound holds. More precisely, for every $c,C>0$,
+find $n\ge66$, a binary matrix $A$ of order $n$ and $0<\varepsilon<1$
+such that
+\[
+ d_H(A)\ge\varepsilon
+ \quad\text{and}\quad
+ N_H(A)<c\,\varepsilon^C n^{132}.
+\]
+The pattern must be fixed before the constants $c,C$ are chosen.
+\end{document}

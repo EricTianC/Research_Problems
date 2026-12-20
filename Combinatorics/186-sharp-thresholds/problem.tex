@@ -1,0 +1,40 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/A-Sharp-Threshold-Bound-for-Monotone-Graph-Properties-September-25-2026/paper.pdf}
+\def\secondpaper{preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026/hypergraph-influences.pdf}
+\begin{document}
+\sheet{04}{Probabilistic Combinatorics}{186}{Sharp thresholds for graph and hypergraph~properties}
+Fix $n\ge r\ge 2$. A simple $r$-uniform hypergraph on $[n]$ is a
+subset of $E=\binom{[n]}r$. Include every potential edge independently
+with probability $p$ to form a random hypergraph $G_p$. The case $r=2$
+gives an ordinary graph.
+
+Let $f:\{0,1\}^E\to\{0,1\}$ be nonconstant and invariant under
+permutations of the vertices. Suppose that adding edges preserves
+the property $f=1$. For $0<t<1$, define
+\[
+ p_t=\inf\{p\in[0,1]:\Prob(f(G_p)=1)\ge t\}.
+\]
+For $0<\varepsilon<1/2$, the threshold width is the difference
+$p_{1-\varepsilon}-p_\varepsilon$.
+
+\task[Threshold width] Prove that for each fixed $r\ge2$ there is
+a constant $C_r$ depending only on $r$ such that
+\[
+ p_{1-\varepsilon}-p_\varepsilon
+ \le C_r\,\frac{\log(1/(2\varepsilon))}
+ {(\log n)^{r/(r-1)}}.
+\]
+In particular, the denominator for ordinary graphs is $(\log n)^2$.
+
+\task[Influence] For $r\ge3$, drop the assumption that $f$ is increasing.
+Let $G_p^{\oplus e}$ denote $G_p$ with edge $e$ toggled. Prove that
+for every $0<p<1$,
+\[
+ \operatorname{Var}(f(G_p))
+ \le \frac{C'_r}{(\log n)^{r/(r-1)}}\!
+ \sum_{e\in E}\Prob\big(f(G_p)\ne f(G_p^{\oplus e})\big),
+\]
+where $C'_r$ is independent of $n,p$ and $f$.
+\end{document}

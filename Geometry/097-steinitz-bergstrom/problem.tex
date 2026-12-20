@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026.pdf}
+\begin{document}
+\sheet{18}{Vector Balancing}{097}{The Euclidean Steinitz–Bergström bound}
+Let $v_1,\ldots,v_N\in\R^d$ be an indexed family with
+$\|v_i\|_2\le1$ for every $i$. The dimension $d$ and length $N$
+are arbitrary positive integers. Repetitions and zero vectors are
+allowed.
+
+\task[Signing in a prescribed order] Prove that there is an absolute
+constant $C$ such that for every input sequence one can choose signs
+$\varepsilon_1,\ldots,\varepsilon_N\in\{-1,1\}$ with
+\[
+ \max_{1\le k\le N}\left\|\sum_{i=1}^k\varepsilon_i v_i\right\|_2
+ \le C\sqrt d.
+\]
+One choice of signs must control all prefixes simultaneously. It may
+depend on the entire sequence.
+
+\task[Reordering a zero-sum family] Suppose in addition that
+$\sum_{i=1}^N v_i=0$. Prove that some permutation $\pi$ of $[N]$
+satisfies
+\[
+ \max_{1\le k\le N}\left\|\sum_{i=1}^k v_{\pi(i)}\right\|_2
+ \le C\sqrt d.
+\]
+In this part each vector keeps its original sign. A single universal
+constant, enlarged if needed, should work for both assertions.
+\end{document}

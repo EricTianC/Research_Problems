@@ -1,59 +1,59 @@
 # Research Problems
 
-This collection contains 20 problems selected from the 722 in the [OpenAI Math catalog](https://github.com/openai/math/blob/main/CONTENTS.md). The goal is to reproduce experiments with Research Community and evaluate its performance on the same problem statements.
+Twenty mathematics problems for reproducing and evaluating Research Community experiments. Nineteen come from the [original 722-manuscript collection](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/CONTENTS.md). The later [VP vs. VNP paper](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf) completes the set.
 
-Each title opens a one-page English problem statement. The matching LaTeX source sits beside the PDF in the same folder. The final column links to the original Lean documentation.
+Start with the **problem** link for the one-page English statement. Open the **paper** after the test to compare arguments. Each **ID** links to the folder containing the statement, its LaTeX source and the original OpenAI PDF.
 
-## [Analysis](Analysis/)
+## Reading order
 
-| No. | Topic | Problem | OpenAI ID |
-| ---: | --- | --- | ---: |
-| 01 | Partial Differential Equations | [Global regularity for the relativistic Vlasov–Maxwell system](Analysis/01-vlasov-maxwell.pdf) | [#362](https://github.com/openai/math/blob/main/lean/docs/362.md) |
-| 02 | Partial Differential Equations | [Nonuniqueness of entropy solutions to the hard-sphere Boltzmann equation](Analysis/02-hard-sphere-boltzmann.pdf) | [#363](https://github.com/openai/math/blob/main/lean/docs/363.md) |
-| 03 | Partial Differential Equations | [The critical dimension for the one-phase Bernoulli problem](Analysis/03-bernoulli-critical-dimension.pdf) | [#367](https://github.com/openai/math/blob/main/lean/docs/367.md) |
-| 04 | Partial Differential Equations | [The hot spots conjecture for simply connected planar domains](Analysis/04-hot-spots.pdf) | [#369](https://github.com/openai/math/blob/main/lean/docs/369.md) |
-| 05 | Partial Differential Equations | [Stable blow-up for the defocusing nonlinear Schrödinger equation](Analysis/05-defocusing-schrodinger.pdf) | [#371](https://github.com/openai/math/blob/main/lean/docs/371.md) |
-| 14 | Harmonic Analysis | [The Falconer distance conjecture](Analysis/14-falconer-distances.pdf) | [#073](https://github.com/openai/math/blob/main/lean/docs/073.md) |
-| 15 | Harmonic Analysis | [Almost everywhere convergence of Fourier series for L log L functions](Analysis/15-fourier-convergence.pdf) | [#075](https://github.com/openai/math/blob/main/lean/docs/075.md) |
+The four groups follow manuscript length. Page counts include references and appendices. Sixteen problems span every length from 20 to 30 pages. Family #186 has two papers, counted separately and summed for the reading order.
 
-## [Mathematical Physics](Mathematical_Physics/)
+### Under 20 pages
 
-| No. | Topic | Problem | OpenAI ID |
-| ---: | --- | --- | ---: |
-| 06 | Atomic Physics | [The atomic ionization conjecture](Mathematical_Physics/06-atomic-ionization.pdf) | [#263](https://github.com/openai/math/blob/main/lean/docs/263.md) |
-| 07 | Quantum Statistical Mechanics | [Bose–Einstein condensation at positive temperature for hard spheres](Mathematical_Physics/07-bose-condensation.pdf) | [#267](https://github.com/openai/math/blob/main/lean/docs/267.md) |
-| 08 | Quantum Hall Effect | [A uniform spectral gap for the Laughlin state](Mathematical_Physics/08-laughlin-gap.pdf) | [#269](https://github.com/openai/math/blob/main/lean/docs/269.md) |
-| 09 | Density Functional Theory | [Monge plans for three-marginal Coulomb transport](Mathematical_Physics/09-coulomb-transport.pdf) | [#373](https://github.com/openai/math/blob/main/lean/docs/373.md) |
+| No. | OpenAI ID | Field | Problem | Pages | OpenAI paper | Upstream |
+| ---: | --- | --- | --- | ---: | --- | --- |
+| 01 | [#190](Combinatorics/190-ordered-matrix-removal/) | Combinatorics | [Removal bounds for ordered binary matrices](Combinatorics/190-ordered-matrix-removal/problem.pdf) | 12 | [PDF](Combinatorics/190-ordered-matrix-removal/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Polynomial-removal-fails-for-ordered-binary-matrices-September-25-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/190.md) |
+| 02 | [#238](Probability/238-thorp-shuffle/) | Probability | [The mixing time of the Thorp shuffle](Probability/238-thorp-shuffle/problem.pdf) | 14 | [PDF](Probability/238-thorp-shuffle/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/238.md) |
+| 03 | [#179](Combinatorics/179-circulant-hadamard/) | Combinatorics | [Circulant Hadamard matrices and Barker sequences](Combinatorics/179-circulant-hadamard/problem.pdf) | 15 | [PDF](Combinatorics/179-circulant-hadamard/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-circulant-Hadamard-conjecture-September-23-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/179.md) |
+| 04 | [#186](Combinatorics/186-sharp-thresholds/) | Combinatorics | [Sharp thresholds for graph and hypergraph properties](Combinatorics/186-sharp-thresholds/problem.pdf) | 10 + 8 = 18 | [graphs](Combinatorics/186-sharp-thresholds/openai-graphs.pdf), [hypergraphs](Combinatorics/186-sharp-thresholds/openai-hypergraphs.pdf) | [graphs](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Sharp-Threshold-Bound-for-Monotone-Graph-Properties-September-25-2026/paper.pdf), [hypergraphs](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-uniform-influence-bound-for-hypergraph-properties-October-5-2026/hypergraph-influences.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/186.md) |
 
-## [Probability](Probability/)
+### 20–22 pages
 
-| No. | Topic | Problem | OpenAI ID |
-| ---: | --- | --- | ---: |
-| 10 | First-Passage Percolation | [Bi-infinite geodesics in planar first-passage percolation](Probability/10-first-passage-geodesics.pdf) | [#212](https://github.com/openai/math/blob/main/lean/docs/212.md) |
-| 11 | Percolation | [Infinite clusters at criticality](Probability/11-critical-percolation.pdf) | [#213](https://github.com/openai/math/blob/main/lean/docs/213.md) |
-| 12 | Self-Avoiding Walks | [The diameter exponent for self-avoiding walks on the honeycomb lattice](Probability/12-honeycomb-walk.pdf) | [#237](https://github.com/openai/math/blob/main/lean/docs/237.md) |
-| 13 | Markov Chains | [The mixing time of the Thorp shuffle](Probability/13-thorp-shuffle.pdf) | [#238](https://github.com/openai/math/blob/main/lean/docs/238.md) |
+| No. | OpenAI ID | Field | Problem | Pages | OpenAI paper | Upstream |
+| ---: | --- | --- | --- | ---: | --- | --- |
+| 05 | [#213](Probability/213-cubic-percolation/) | Probability | [Critical percolation on the cubic lattice](Probability/213-cubic-percolation/problem.pdf) | 20 | [PDF](Probability/213-cubic-percolation/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/213.md) |
+| 06 | [#370](Analysis/370-henon-lane-emden/) | Analysis | [The subcritical Hénon–Lane–Emden system](Analysis/370-henon-lane-emden/problem.pdf) | 20 | [PDF](Analysis/370-henon-lane-emden/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/370.md) |
+| 07 | [#369](Analysis/369-hot-spots/) | Analysis | [The hot spots conjecture for simply connected planar domains](Analysis/369-hot-spots/problem.pdf) | 21 | [PDF](Analysis/369-hot-spots/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Strict-hot-spots-and-absence-of-interior-critical-points-on-smooth-simply-connected-planar-domains-September-24-2026/main.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/369.md) |
+| 08 | [#379](Theoretical_Computer_Science/379-vp-vnp/) | Theoretical Computer Science | [Separating VP and VNP over every field](Theoretical_Computer_Science/379-vp-vnp/problem.pdf) | 21 | [PDF](Theoretical_Computer_Science/379-vp-vnp/openai.pdf) | [source](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/379.md) |
+| 09 | [#269](Mathematical_Physics/269-laughlin-gap/) | Mathematical Physics | [A uniform spectral gap for the Laughlin state](Mathematical_Physics/269-laughlin-gap/problem.pdf) | 22 | [PDF](Mathematical_Physics/269-laughlin-gap/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026/A-Fock-space-inequality-and-the-Laughlin-spectral-gap-September-24-2026.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/269.md) |
+| 10 | [#131](Probability/131-switch-chain/) | Probability | [Mixing of the switch chain for prescribed degrees](Probability/131-switch-chain/problem.pdf) | 22 | [PDF](Probability/131-switch-chain/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Polynomial-Mixing-of-the-Switch-Chain-for-Every-Graphical-Degree-Sequence-September-25-2026/main.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/131.md) |
 
-## [Geometry](Geometry/)
+### 23–26 pages
 
-| No. | Topic | Problem | OpenAI ID |
-| ---: | --- | --- | ---: |
-| 16 | Convex Geometry | [Mahler’s volume product conjecture](Geometry/16-mahler-volume-product.pdf) | [#087](https://github.com/openai/math/blob/main/lean/docs/087.md) |
-| 17 | Gaussian Geometry | [The Gaussian propeller conjecture](Geometry/17-gaussian-propeller.pdf) | [#096](https://github.com/openai/math/blob/main/lean/docs/096.md) |
+| No. | OpenAI ID | Field | Problem | Pages | OpenAI paper | Upstream |
+| ---: | --- | --- | --- | ---: | --- | --- |
+| 11 | [#092](Geometry/092-lattice-covering/) | Geometry | [Covering space by lattice translates of a convex body](Geometry/092-lattice-covering/problem.pdf) | 23 | [PDF](Geometry/092-lattice-covering/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-single-lattice-covering-bound-of-order-n-log-n-September-23-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/092.md) |
+| 12 | [#191](Combinatorics/191-heilbronn-triangles/) | Combinatorics | [A power improvement for Heilbronn’s triangle problem](Combinatorics/191-heilbronn-triangles/problem.pdf) | 24 | [PDF](Combinatorics/191-heilbronn-triangles/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/A-power-improvement-in-the-Heilbronn-triangle-lower-bound-September-25-2026/main.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/191.md) |
+| 13 | [#160](Combinatorics/160-van-der-waerden/) | Combinatorics | [Superexponential growth of van der Waerden numbers](Combinatorics/160-van-der-waerden/problem.pdf) | 25 | [PDF](Combinatorics/160-van-der-waerden/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Quantitative-Superexponential-Bounds-for-van-der-Waerden-Numbers-September-23-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/160.md) |
+| 14 | [#087](Geometry/087-symmetric-mahler/) | Geometry | [The symmetric Mahler conjecture](Geometry/087-symmetric-mahler/problem.pdf) | 26 | [PDF](Geometry/087-symmetric-mahler/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-symmetric-Mahler-conjecture-and-its-equality-cases-September-22-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/087.md) |
+| 15 | [#096](Geometry/096-gaussian-propeller/) | Geometry | [The Gaussian propeller conjecture](Geometry/096-gaussian-propeller/problem.pdf) | 26 | [PDF](Geometry/096-gaussian-propeller/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Gaussian-Propeller-Bound-in-Every-Dimension-September-24-2026/main.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/096.md) |
 
-## [Combinatorics](Combinatorics/)
+### 27–30 pages
 
-| No. | Topic | Problem | OpenAI ID |
-| ---: | --- | --- | ---: |
-| 18 | Additive Combinatorics | [The Erdős conjecture on sums of reciprocals](Combinatorics/18-erdos-reciprocals.pdf) | [#159](https://github.com/openai/math/blob/main/lean/docs/159.md) |
-| 19 | Extremal Graph Theory | [Sidorenko’s conjecture](Combinatorics/19-sidorenko.pdf) | [#161](https://github.com/openai/math/blob/main/lean/docs/161.md) |
-
-## [Theoretical Computer Science](Theoretical_Computer_Science/)
-
-| No. | Topic | Problem | OpenAI ID |
-| ---: | --- | --- | ---: |
-| 20 | Algebraic Complexity | [An upper bound on the matrix multiplication exponent](Theoretical_Computer_Science/20-matrix-multiplication.pdf) | [#107](https://github.com/openai/math/blob/main/lean/docs/107.md) |
+| No. | OpenAI ID | Field | Problem | Pages | OpenAI paper | Upstream |
+| ---: | --- | --- | --- | ---: | --- | --- |
+| 16 | [#167](Combinatorics/167-pinned-distances/) | Combinatorics | [Distinct distances from a typical point in the plane](Combinatorics/167-pinned-distances/problem.pdf) | 27 | [PDF](Combinatorics/167-pinned-distances/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-weak-pinned-planar-distance-theorem-September-23-2026/paper.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/167.md) |
+| 17 | [#262](Mathematical_Physics/262-lieb-thirring/) | Mathematical Physics | [Equality in the one-dimensional matrix Lieb–Thirring inequality](Mathematical_Physics/262-lieb-thirring/problem.pdf) | 28 | [PDF](Mathematical_Physics/262-lieb-thirring/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Equality-cases-in-the-sharp-one-dimensional-matrix-Lieb-Thirring-inequality-October-5-2026/sharp-one-dimensional-lieb-thirring-inequalities-matrix-potentials.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/262.md) |
+| 18 | [#097](Geometry/097-steinitz-bergstrom/) | Geometry | [The Euclidean Steinitz–Bergström bound](Geometry/097-steinitz-bergstrom/problem.pdf) | 29 | [PDF](Geometry/097-steinitz-bergstrom/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/097.md) |
+| 19 | [#268](Mathematical_Physics/268-haldane-gap/) | Mathematical Physics | [The Haldane gap for a periodic spin-one chain](Mathematical_Physics/268-haldane-gap/problem.pdf) | 30 | [PDF](Mathematical_Physics/268-haldane-gap/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/paper.pdf) |
+| 20 | [#354](Geometry/354-torus-isoperimetry/) | Geometry | [Isoperimetry on the cubic flat three-torus](Geometry/354-torus-isoperimetry/problem.pdf) | 30 | [PDF](Geometry/354-torus-isoperimetry/openai.pdf) | [source](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Isoperimetric-Conjecture-for-the-Cubic-Flat-Three-Torus-September-24-2026/article.pdf), [Lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/354.md) |
 
 ## Build
 
-With TeX Live (including pdfLaTeX, New TX and latexmk) and Make installed, run `make` from the repository root. To rebuild one sheet, run `latexmk -pdf <filename>.tex` in its field folder.
+Run `make` from the repository root with TeX Live, New TX, latexmk and Make installed. For a single statement, run `latexmk -pdf problem.tex` inside its folder. Both commands leave the original papers untouched.
+
+## Sources
+
+The English statements are adaptations for testing. Each OpenAI ID identifies a result family. For families with several papers, the table links the manuscripts used for that specific statement. The original PDFs are reproduced unchanged from [openai/math](https://github.com/openai/math) under the [Apache License 2.0](LICENSE-OpenAI).
+
+[Previous 20-problem selection](https://github.com/luosw07/Research_Problems/tree/32761a8623be2a7d2154e8ede070667973766acb)

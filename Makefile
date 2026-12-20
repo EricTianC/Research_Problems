@@ -1,4 +1,4 @@
-SOURCES := $(wildcard */*.tex)
+SOURCES := $(wildcard */*/problem.tex)
 PDFS := $(SOURCES:.tex=.pdf)
 
 .PHONY: all

@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/A-power-improvement-in-the-Heilbronn-triangle-lower-bound-September-25-2026/main.pdf}
+\begin{document}
+\sheet{12}{Discrete Geometry}{191}{A power improvement for Heilbronn’s triangle~problem}
+For $n\ge3$, let $P$ consist of $n$ distinct points in the unit
+square $[0,1]^2$. For three distinct points $x,y,z\in P$, their
+triangle has area
+\[
+ A(x,y,z)=\tfrac12\big|\det(y-x,z-x)\big|.
+\]
+Define the smallest area determined by $P$ and the optimal such
+value among all configurations by
+\[
+ a(P)=\min_{\substack{x,y,z\in P\\ x,y,z\ \mathrm{distinct}}}
+ A(x,y,z),\qquad
+ \Delta(n)=\sup_{\substack{P\subset[0,1]^2\\ |P|=n}}a(P).
+\]
+In particular, a configuration containing three collinear points has
+$a(P)=0$.
+
+\task Prove that there exist absolute constants $\eta>0$, $c>0$
+and $n_0$ such that
+\[
+ \Delta(n)\ge c\,n^{-2+\eta}\qquad(n\ge n_0).
+\]
+For every sufficiently large $n$, one configuration must satisfy
+the area bound for all $\binom n3$ triples simultaneously. The gain
+$\eta$ in the exponent must stay fixed as $n$ grows.
+\end{document}

@@ -26,6 +26,12 @@
 \AtEndDocument{%
   \par\vspace{10pt}\vfill
   \hrule height .3pt\vspace{4pt}
-  {\footnotesize\href{https://github.com/openai/math/blob/main/CONTENTS.md}{OpenAI Math}%
-  \hfill\href{https://github.com/openai/math/blob/main/lean/docs/\sourceid.md}%
-  {Problem \#\sourceid\enspace$\cdot$\enspace Lean documentation}\par}}
+  {\footnotesize\href{https://github.com/openai/math/blob/\revision/CONTENTS.md}{OpenAI Math}%
+  \hfill\ifdefined\secondpaper
+  Family \#\sourceid\enspace$\cdot$\enspace
+  \href{https://github.com/openai/math/blob/\revision/\paperpath}{Graphs}%
+  \enspace$\cdot$\enspace
+  \href{https://github.com/openai/math/blob/\revision/\secondpaper}{Hypergraphs}%
+  \else
+  \href{https://github.com/openai/math/blob/\revision/\paperpath}%
+  {Family \#\sourceid\enspace$\cdot$\enspace Original manuscript}\fi\par}}

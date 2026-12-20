@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{19}{Quantum Spin Systems}{268}{The Haldane gap for a periodic spin-one chain}
+Consider an even ring of length $L\ge4$ with Hilbert space
+$\mathcal H_L=(\mathbb C^3)^{\otimes L}$. Let $S^x,S^y,S^z$ denote
+the self-adjoint irreducible spin-one matrices normalized by
+\[
+ [S^x,S^y]=iS^z,\qquad
+ (S^x)^2+(S^y)^2+(S^z)^2=2I_3,
+\]
+with the other commutation relations given by cyclic permutation.
+
+Write $S_j^\alpha$ for $S^\alpha$ acting on site $j$ and the identity
+on all other sites. Set $S_L^\alpha=S_0^\alpha$. The antiferromagnetic
+Heisenberg Hamiltonian at unit coupling is
+\[
+ H_L=\sum_{j=0}^{L-1}\sum_{\alpha\in\{x,y,z\}}
+ S_j^\alpha S_{j+1}^\alpha.
+\]
+Let $E_0(L)=\min\sigma(H_L)$. Define the spectral gap above the whole
+ground space by
+\[
+ \gamma_L=\min\{E-E_0(L):E\in\sigma(H_L),\ E>E_0(L)\}.
+\]
+
+\task Prove that the gap stays positive uniformly as the ring grows,
+\[
+ \liminf_{\substack{L\to\infty\\ L\ \mathrm{even}}}\gamma_L>0.
+\]
+Show also that for all sufficiently large even $L$ the ground space
+is one-dimensional.
+\end{document}

@@ -1,0 +1,29 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-weak-pinned-planar-distance-theorem-September-23-2026/paper.pdf}
+\begin{document}
+\sheet{16}{Discrete Geometry}{167}{Distinct distances from a typical point in the plane}
+Let $P\subset\R^2$ be a set of $n$ distinct points. For a fixed
+point $x\in P$, define its pinned distance set by
+\[
+ D_P(x)=\{\|x-y\|_2:y\in P,\ y\ne x\}.
+\]
+Its size is the number of distinct positive radii of circles centered
+at $x$ that pass through at least one other point of $P$. Several
+points on the same circle contribute just one radius.
+
+For a fixed $\varepsilon>0$, call a point exceptional if
+$|D_P(x)|<n^{1-\varepsilon}$.
+
+\task Prove that the proportion of exceptional points tends to zero
+uniformly over all planar configurations. In precise terms, prove
+\[
+ \lim_{n\to\infty}\ \sup_{\substack{P\subset\R^2\\ |P|=n}}
+ \frac{|\{x\in P:|D_P(x)|<n^{1-\varepsilon}\}|}{n}=0.
+\]
+Thus for every $\delta>0$ there must be a threshold
+$n_0(\varepsilon,\delta)$ such that for every $n\ge n_0$ and
+every $P$, at least $(1-\delta)n$ choices of center determine
+$n^{1-\varepsilon}$ or more distinct distances.
+\end{document}

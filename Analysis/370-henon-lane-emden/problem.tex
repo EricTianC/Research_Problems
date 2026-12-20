@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-Subcritical-Henon-Lane-Emden-Conjecture-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{06}{Partial Differential Equations}{370}{The subcritical Hénon–Lane–Emden system}
+Let $n\ge2$, let $p,q>0$, and let $A,B$ be arbitrary real numbers.
+On the punctured space $\R^n\setminus\{0\}$ consider
+\[
+ \begin{aligned}
+ -\Delta u(x)&=|x|^A v(x)^p,\\
+ -\Delta v(x)&=|x|^B u(x)^q.
+ \end{aligned}
+\]
+An entire positive solution here is a pair of functions
+\[
+ u,v\in C(\R^n)\cap C^2(\R^n\setminus\{0\})
+\]
+which are strictly positive everywhere, including at the origin,
+and satisfy both equations pointwise for $x\ne0$.
+
+\task Assume that the parameters lie in the subcritical range
+\[
+ \frac{n+A}{p+1}+\frac{n+B}{q+1}>n-2.
+\]
+Prove that no entire positive solution exists. The assertion must
+hold without radial symmetry, boundedness, or prescribed behavior at
+infinity.
+
+For example, setting $A=B=0$ gives the unweighted Lane–Emden system,
+with the condition $1/(p+1)+1/(q+1)>(n-2)/n$.
+\end{document}

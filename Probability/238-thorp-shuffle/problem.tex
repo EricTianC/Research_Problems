@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/paper.pdf}
+\begin{document}
+\sheet{02}{Markov Chains}{238}{The mixing time of the Thorp shuffle}
+Let $N=2^d$ with $d\ge1$, and write the order of a deck of distinct
+cards as $(c_1,\ldots,c_N)$. Split the deck into two equal halves
+without changing the order within either half.
+
+For $i=1,\ldots,N/2$, take the pair $(c_i,c_{i+N/2})$ and use a fair
+coin to decide which card comes first. Concatenate the ordered pairs
+in increasing order of $i$. This completes one shuffle. All coin
+tosses are independent, both within a shuffle and across shuffles.
+
+Let $P$ be the resulting transition kernel on the permutation group
+$S_N$, and let $\pi$ be the uniform law on $S_N$. For probability
+laws $\mu,\nu$ on this group, define
+\[
+ \|\mu-\nu\|_{\mathrm{TV}}=\frac12\sum_{\sigma\in S_N}
+ |\mu(\sigma)-\nu(\sigma)|.
+\]
+The mixing time of the full deck is
+\[
+ t_{\mathrm{mix}}=\min\left\{t\in\Z_{\ge0}:
+ \max_{\sigma\in S_N}\|P^t(\sigma,\cdot)-\pi\|_{\mathrm{TV}}
+ \le\frac14\right\}.
+\]
+
+\task Prove that $t_{\mathrm{mix}}=\Theta(\log N)$. More precisely,
+find absolute constants $0<c\le C<\infty$ such that for all sufficiently
+large $d$,
+\[
+ c\log N\le t_{\mathrm{mix}}\le C\log N.
+\]
+\end{document}

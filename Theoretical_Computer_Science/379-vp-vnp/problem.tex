@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{d8a83e95f2784780115951f4e26343f0de305676}
+\def\paperpath{preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf}
+\begin{document}
+\sheet{08}{Algebraic Complexity}{379}{Separating \texorpdfstring{$\mathsf{VP}$ and $\mathsf{VNP}$}{VP and VNP} over every field}
+Fix a field $F$. Consider families $(f_n)_{n\ge1}$ of formal
+polynomials over $F$ whose number of variables and total degree are
+bounded by polynomials in $n$.
+
+An arithmetic circuit has input variables and constants from $F$ at
+its leaves, and binary addition and multiplication gates. Its size
+is the number of gates. A gate may feed any number of later gates.
+The output is interpreted as a formal polynomial, even over a finite
+field.
+
+\textit{The class $\mathsf{VP}_F$.} A family belongs to this class
+if each $f_n$ can be computed by a circuit of size polynomial in $n$.
+Circuits may be chosen separately for each $n$.
+
+\textit{The class $\mathsf{VNP}_F$.} A family belongs to this class
+if there are a polynomially bounded integer function $m(n)\ge0$
+and a family $(g_n)\in\mathsf{VP}_F$ such that
+\[
+ f_n(x)=\sum_{y\in\{0,1\}^{m(n)}}g_n(x,y).
+\]
+
+\task Prove that for every field $F$,
+\[
+ \mathsf{VP}_F\subsetneq\mathsf{VNP}_F.
+\]
+Exhibit a family admitting the Boolean sum representation above and
+prove that its arithmetic circuit size has no polynomial upper bound.
+The separation must also cover fields of positive characteristic.
+\end{document}

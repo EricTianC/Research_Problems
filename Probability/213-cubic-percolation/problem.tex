@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{05}{Percolation}{213}{Critical percolation on the cubic lattice}
+Consider the lattice $\Z^3$ with an edge between each pair of vertices
+at Euclidean distance one. Study two independent percolation models,
+each with parameter $p\in[0,1]$.
+
+\textit{Bond percolation.} Declare each edge open with probability $p$,
+independently of all other edges. An open path uses only open edges.
+
+\textit{Site percolation.} Declare each vertex open with probability $p$,
+independently of all other vertices. Every vertex of an open path,
+including both endpoints, must be open.
+
+For either model $m\in\{\mathrm{bond},\mathrm{site}\}$, let $C_m(0)$
+be the cluster of the origin, with the empty cluster assigned to a
+closed origin in the site model. Define
+\[
+ \theta_m(p)=\Prob_p^m\big(|C_m(0)|=\infty\big),\qquad
+ p_c^m=\inf\{p\in[0,1]:\theta_m(p)>0\}.
+\]
+
+\task Prove that at its own critical parameter each model almost surely
+has only finite open clusters. Equivalently, show that
+\[
+ \theta_{\mathrm{bond}}(p_c^{\mathrm{bond}})=
+ \theta_{\mathrm{site}}(p_c^{\mathrm{site}})=0.
+\]
+The two critical parameters are defined separately throughout.
+\end{document}

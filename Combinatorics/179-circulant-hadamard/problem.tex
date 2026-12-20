@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-circulant-Hadamard-conjecture-September-23-2026/paper.pdf}
+\begin{document}
+\sheet{03}{Combinatorial Designs}{179}{Circulant Hadamard matrices and Barker~sequences}
+Let $h=(h_0,\ldots,h_{n-1})$ be a sequence of signs in $\{-1,1\}$.
+Its circulant matrix is the $n\times n$ matrix
+\[
+ H_{ij}=h_{(j-i)\bmod n},\qquad 0\le i,j<n.
+\]
+It is a Hadamard matrix if $HH^{\mathsf T}=nI_n$. In terms of the
+first row this means that the periodic autocorrelations vanish at
+every nonzero shift,
+\[
+ \sum_{j=0}^{n-1}h_jh_{(j+t)\bmod n}=0,\qquad 1\le t<n.
+\]
+
+\task[Circulant matrices] Prove that a real circulant Hadamard
+matrix of order $n$ exists if and only if $n=1$ or $n=4$.
+
+\task[Barker sequences] Now compare only the overlapping entries at
+each shift. A sign sequence of length $n>1$ is a Barker sequence if
+\[
+ \left|\sum_{j=0}^{n-1-t}h_jh_{j+t}\right|\le 1
+ \qquad (1\le t<n).
+\]
+Deduce, using the classical Barker sequence results as needed, that
+the possible lengths greater than one are exactly
+\[
+ 2,\ 3,\ 4,\ 5,\ 7,\ 11,\ 13.
+\]
+\end{document}
