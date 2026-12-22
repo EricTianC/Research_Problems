@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-Reconstruction-Threshold-for-the-Ferromagnetic-Four-State-Potts-Model-October-5-2026/four-state-potts.pdf}
+\begin{document}
+\sheet{29}{Broadcasting on Trees}{229}{Reconstruction in the four-state Potts model}
+Give the root $o$ of a tree $T$ a uniform spin in $\{1,2,3,4\}$. On
+each edge independently, the child copies the parent with probability
+$\lambda\in[0,1]$ and otherwise draws a fresh uniform spin. Thus
+\[
+ \Prob(\sigma_{\mathrm{child}}=j\mid\sigma_{\mathrm{parent}}=i)
+ =\lambda\,\mathbf 1_{\{i=j\}}+\frac{1-\lambda}{4}.
+\]
+Consider two tree laws. In the first, every vertex has exactly $d$
+children for an integer $d\ge2$. In the second, offspring counts are
+independent Poisson variables of mean $d>0$, independent of the spins
+and transmission randomness.
+
+Observe the whole rooted tree and the spins at distance $n$ from $o$,
+denoted by $\sigma_{L_n}$. Set
+\[
+ a_n=\mathbb E\left[\frac12\sum_{i=1}^4
+ \left|\Prob(\sigma_o=i\mid T,\sigma_{L_n})-\frac14\right|\right].
+\]
+For the random tree, an empty level gives an empty spin observation.
+Average over all trees, including those that become extinct.
+
+\task Determine exactly when $a_n\to0$ and when $\liminf_n a_n>0$
+in each model. Resolve the boundary case $d\lambda^2=1$ explicitly.
+\end{document}

@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/main.pdf}
+\begin{document}
+\sheet{31}{Information Theory}{119}{A binary summary of noisy bits}
+Let $X$ be uniform on $\{-1,1\}^n$, with $n\ge1$. A possibly randomized
+summary $U\in\{-1,1\}$ is drawn from a conditional law given $X$.
+Independently of $(X,U)$, sample independent signs $Z_i$ with
+$\mathbb E Z_i=\rho\in[-1,1]$. Observe $Y_i=X_iZ_i$.
+
+Use natural logarithms and the convention $0\log0=0$. For a sign
+of mean $r$, its entropy and its entropy deficit are
+\[
+ \begin{aligned}
+ h(r)&=-\tfrac{1+r}{2}\log\tfrac{1+r}{2}
+       -\tfrac{1-r}{2}\log\tfrac{1-r}{2},\\
+ \psi(r)&=\log 2-h(r).
+ \end{aligned}
+\]
+Write $\psi^{-1}$ for the inverse on the increasing branch $0\le r\le1$.
+For an observation $W$, write $I(U;W)=H(U)-H(U\mid W)$.
+
+\task At a fixed value of $I(U;X)$, determine the greatest possible
+information $I(U;Y)$ retained after the noise. Prove the bound
+\[
+ I(U;Y)\le \psi\bigl(|\rho|\,\psi^{-1}(I(U;X))\bigr)
+\]
+and establish its sharpness for every feasible initial information.
+Include deterministic Boolean summaries and randomized ones.
+\end{document}

@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{26}{Quantum Information}{276}{Classical capacity of a generalized amplitude-damping channel}
+For $0\le\gamma,\nu\le1$, define the generalized amplitude-damping
+channel $\mathcal A=\mathcal A_{\gamma,\nu}$ on qubit states by
+\[
+ \begin{pmatrix}1-q&z\\ \bar z&q\end{pmatrix}
+ \longmapsto
+ \begin{pmatrix}1-t&\sqrt{1-\gamma}\,z\\
+ \sqrt{1-\gamma}\,\bar z&t\end{pmatrix},
+ \qquad t=(1-\gamma)q+\gamma\nu .
+\]
+Here $\gamma$ is the damping strength and $\nu$ is the stationary
+excited-state population. Use entropy in bits,
+$S(\rho)=-\operatorname{Tr}(\rho\log_2\rho)$.
+
+For any channel $\mathcal N$, let
+\[
+ \chi(\mathcal N)=\sup_{\{p_i,\rho_i\}}
+ \left[S\left(\sum_i p_i\mathcal N(\rho_i)\right)
+       -\sum_i p_i S(\mathcal N(\rho_i))\right],
+\]
+where the supremum is over finite ensembles of input states. The
+unassisted classical capacity of a memoryless channel is
+\[
+ C(\mathcal A)=\sup_{m\ge1}\frac{1}{m}\chi(\mathcal A^{\otimes m}).
+\]
+For $m$ uses the input states may be entangled across the $m$ qubits.
+
+\task Determine $C(\mathcal A)$ for all parameters. Decide whether
+$\chi(\mathcal A^{\otimes m})=m\chi(\mathcal A)$ for every $m$. Give a
+one-variable optimization for the capacity and an attaining ensemble.
+\end{document}

@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-curve-scaling-limit-of-half-plane-double-dimers-September-23-2026/paper.pdf}
+\begin{document}
+\sheet{33}{Random Geometry}{226}{The scaling limit of double-dimer loops}
+On the nearest-neighbor grid $\mathbb H\cap\delta\Z^2$ in the open
+upper half-plane, take two independent perfect matchings with the
+Temperleyan law. This is the local limit of uniform matchings inside
+simple polygons on $(0,\delta)+2\delta\Z^2$. Retain the fine grid in
+the closed polygon and delete one coarse boundary vertex. Exhaust
+$\mathbb H$ with the deleted vertex escaping to infinity.
+
+Superpose the matchings and remove doubled edges. Regard the remaining
+cycles as unrooted, unoriented polygonal loops $\mathcal L_\delta$.
+Map the half-plane to the unit disk by
+\[
+ F(z)=\frac{z-\mathrm i}{z+\mathrm i}.
+\]
+Measure distance between loops in the disk by
+\[
+ d(\gamma,\eta)=\inf_\phi\sup_{t\in S^1}|\gamma(t)-\eta(\phi(t))|,
+\]
+over circle homeomorphisms of either orientation. Two collections
+are close at scale $\varepsilon$ if a partial bijection pairs loops
+within distance $\varepsilon$ and covers every loop on either side
+of diameter greater than $\varepsilon$.
+
+\task Prove that $F(\mathcal L_\delta)$ converges in law as
+$\delta\downarrow0$ to nested $\mathrm{CLE}_4$ in the disk for this
+collection topology. Include every nesting level, obtained by sampling
+independent conformal loop ensembles recursively inside the loops
+of the previous generation.
+\end{document}

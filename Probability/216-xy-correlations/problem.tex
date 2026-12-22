@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-critical-correlation-exponent-of-the-planar-XY-model-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{36}{Statistical Mechanics}{216}{The critical exponent of the planar XY model}
+Let $\Lambda_L=[-L,L]^2\cap\Z^2$ with all nearest-neighbor edges
+$E_L$. At each site $x$ put an angle $\theta_x\in\R/(2\pi\Z)$.
+At inverse temperature $b>0$, the ferromagnetic XY model with free
+boundary conditions has density
+\[
+ \dd\mu_{L,b}(\theta)=\frac{1}{Z_{L,b}}
+ \exp\left(b\sum_{\{x,y\}\in E_L}\cos(\theta_x-\theta_y)\right)
+ \prod_{x\in\Lambda_L}\frac{\dd\theta_x}{2\pi}.
+\]
+Each edge appears once. There is no external field. With $e_1=(1,0)$,
+define the infinite-volume correlation and its exponential decay rate
+\[
+ C_b(n)=\lim_{L\to\infty}\mathbb E_{\mu_{L,b}}
+       \cos(\theta_0-\theta_{ne_1}),\qquad
+ m(b)=\lim_{n\to\infty}-\frac{\log C_b(n)}{n}.
+\]
+Take the first limit at fixed separation $n$. Use the critical point
+$b_c=\inf\{b>0:m(b)=0\}$. You may assume these limits exist and that
+$0<b_c<\infty$ with $m(b_c)=0$.
+
+\task Prove that the critical spin correlation satisfies
+\[
+ \lim_{n\to\infty}\frac{\log C_{b_c}(n)}{\log n}=-\frac14.
+\]
+This asks for the exponent along a lattice axis and allows
+multiplicative logarithmic corrections.
+\end{document}

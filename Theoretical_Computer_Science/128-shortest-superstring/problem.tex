@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/A-Polynomial-Time-2-Approximation-for-Shortest-Common-Superstring-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{24}{Approximation Algorithms}{128}{Approximating the shortest common superstring}
+Let $S$ be a finite collection of explicitly given strings over a finite
+alphabet. A string $T$ is a common superstring if every $s\in S$
+occurs in $T$ as a contiguous substring. Equivalently, for every $s$
+there are strings $u_s,v_s$ with
+\[
+ T=u_s\,s\,v_s.
+\]
+Occurrences of different strings may overlap. A repeated input string
+can be covered by one occurrence.
+
+For example, the strings $\mathtt{abca}$ and $\mathtt{cab}$ both
+occur in $\mathtt{abcab}$. Define
+\[
+ \operatorname{OPT}(S)=\min\{|T|:T\text{ is a common superstring of }S\}.
+\]
+
+\task Give a deterministic algorithm that constructs a common
+superstring $T$ satisfying
+\[
+ |T|\le 2\,\operatorname{OPT}(S)
+\]
+on every input. Prove both the approximation guarantee and a
+polynomial bound on the running time in the full input encoding,
+including the symbol labels.
+
+The algorithm may choose its own rule for combining strings. The
+question concerns the existence of an algorithm with this guarantee.
+\end{document}

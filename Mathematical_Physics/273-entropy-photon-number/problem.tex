@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-entropy-photon-number-inequality-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{32}{Quantum Information}{273}{Entropy photon number at a beam splitter}
+Fix $n\ge1$. Let $\rho_A$ and $\rho_B$ be states of two systems of
+$n$ bosonic modes, with annihilation operators $a_j$ and $b_j$.
+Assume finite mean energy,
+\[
+ \operatorname{Tr}\left(\rho_A\sum_{j=1}^n a_j^\dagger a_j\right)<\infty,
+ \qquad
+ \operatorname{Tr}\left(\rho_B\sum_{j=1}^n b_j^\dagger b_j\right)<\infty .
+\]
+The joint input is $\rho_A\otimes\rho_B$. Modes within either input
+may be entangled. Mix corresponding modes on beam splitters with
+transmissivity $\eta\in[0,1]$, and let $\rho_C$ be the reduced state
+of the output modes
+\[
+ c_j=\sqrt{\eta}\,a_j+\sqrt{1-\eta}\,b_j,\qquad 1\le j\le n.
+\]
+
+Use $S(\rho)=-\operatorname{Tr}(\rho\log\rho)$ in nats. Set
+$g(t)=(t+1)\log(t+1)-t\log t$ for $t\ge0$, with $0\log0=0$.
+This strictly increasing function defines the entropy photon number
+\[
+ N(\rho)=g^{-1}\big(S(\rho)/n\big).
+\]
+
+\task Prove the entropy photon-number inequality
+\[
+ N(\rho_C)\ge\eta N(\rho_A)+(1-\eta)N(\rho_B)
+\]
+for every finite number of modes and every admissible input pair.
+\end{document}

@@ -1,0 +1,35 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/The-first-lattice-correction-to-Blochs-law-October-5-2026/first-lattice-correction-bloch-law.pdf}
+\begin{document}
+\sheet{34}{Quantum Magnetism}{271}{The first lattice correction to Bloch's law}
+Fix $S\in\{\tfrac12,1,\tfrac32,\ldots\}$ and set
+$\Lambda_N=[-N,N]^3\cap\Z^3$. Let $\mathbf S_x$ be the spin-$S$
+operators at site $x$, with $\mathbf S_x^2=S(S+1)I$. Take free
+boundaries and count every nearest-neighbor edge once. Define
+\[
+ H_N=-\sum_{\langle x,y\rangle\subset\Lambda_N}
+          \mathbf S_x\cdot\mathbf S_y,\qquad
+ M_N=\sum_{x\in\Lambda_N} S_x^3 .
+\]
+For inverse temperature $\beta>0$ and field $h\ge0$, the pressure
+and spontaneous magnetization are
+\[
+ p_\beta(h)=\lim_{N\to\infty}\frac{\log\operatorname{Tr}
+ e^{-\beta(H_N-hM_N)}}{\beta|\Lambda_N|},
+ \qquad m_S(\beta)=\partial_h^+ p_\beta(0).
+\]
+Take the volume limit before the right derivative at zero field.
+Bloch's leading term in $S-m_S(\beta)$ is
+$\zeta(3/2)(\beta S)^{-3/2}/(8\pi^{3/2})$, where $\zeta$ is the
+Riemann zeta function.
+
+\task Determine the first lattice correction. Prove that the following
+limit exists and evaluate it for every fixed $S$.
+\[
+ \lim_{\beta\to\infty}(\beta S)^{5/2}
+ \left(S-m_S(\beta)-\frac{\zeta(3/2)}{8\pi^{3/2}}(\beta S)^{-3/2}\right).
+\]
+Justify the expansion for the interacting spin Hamiltonian.
+\end{document}

@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{27}{Quantum Complexity}{274}{Parity in constant-depth quantum circuits}
+A quantum circuit receives $x\in\{0,1\}^n$ in the computational
+basis and additional qubits initialized to $|0\rangle$. Each layer
+consists of gates with pairwise disjoint supports. Allowed gates are
+arbitrary one-qubit unitaries and Toffoli gates with any number of
+controls. A Toffoli gate acts on basis states by
+\[
+ |b_1,\ldots,b_k,t\rangle\longmapsto
+ |b_1,\ldots,b_k,t\oplus(b_1\cdots b_k)\rangle.
+\]
+At the end, one designated qubit is measured in the computational
+basis to give a bit $Y$. All remaining qubits may be discarded,
+with no requirement to restore the ancillas.
+
+Define $\operatorname{PARITY}(x)=x_1\oplus\cdots\oplus x_n$.
+
+\task Fix an integer $d\ge0$, a real $c\ge1$ and
+$0<\varepsilon\le1/2$. Can circuits of depth at most $d$ with at
+most $n^c$ total qubits achieve
+\[
+ \min_{x\in\{0,1\}^n}
+ \Prob\bigl(Y=\operatorname{PARITY}(x)\mid x\bigr)
+ \ge \tfrac12+\varepsilon
+\]
+for arbitrarily large $n$? Resolve the question for every fixed
+choice of these parameters. The circuit may depend on $n$.
+\end{document}

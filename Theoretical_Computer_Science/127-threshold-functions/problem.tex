@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Average-Sensitivity-of-Polynomial-Threshold-Functions-September-25-2026/main.pdf}
+\begin{document}
+\sheet{23}{Boolean Analysis}{127}{Average sensitivity of polynomial~threshold~functions}
+Let $X$ be uniform on the discrete cube $\{-1,1\}^n$. For $i\in[n]$,
+write $X^{(i)}$ for $X$ with coordinate $i$ negated.
+For a function $f:\{-1,1\}^n\to\{-1,1\}$, its average sensitivity is
+\[
+ I(f)=\sum_{i=1}^n\Prob\big(f(X)\ne f(X^{(i)})\big).
+\]
+Thus $I(f)$ is the expected number of neighbors of $X$ that have
+the opposite sign.
+
+Fix $1\le d\le n$. Let $p$ be a real multilinear polynomial in $n$
+variables of total degree at most $d$. Its threshold function is
+\[
+ f(x)=
+ \begin{cases}
+  1 &\text{if }p(x)\ge0,\\
+ -1 &\text{if }p(x)<0.
+ \end{cases}
+\]
+
+\task Establish a uniform upper bound of order $d\sqrt n$ for $I(f)$.
+In particular, prove the quantitative estimate
+\[
+ I(f)\le 8d\sqrt n.
+\]
+The coefficients of $p$ are arbitrary. The estimate must also cover
+polynomials that vanish at some vertices of the cube.
+\end{document}

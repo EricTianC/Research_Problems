@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Entropy-and-Face-Dimension-of-the-Perfect-Matching-Polytope-September-23-2026/main.pdf}
+\begin{document}
+\sheet{35}{Approximate Counting}{113}{Entropy on the perfect-matching polytope}
+Let $G=(V,E)$ be a finite loopless multigraph on $2m$ vertices,
+$m\ge1$, with a nonempty set $\mathcal M$ of perfect matchings.
+Parallel edges are distinguished. Each $M\in\mathcal M$ has an
+incidence vector $\mathbf 1_M\in\{0,1\}^E$. Put
+\[
+ P(G)=\operatorname{conv}\{\mathbf 1_M:M\in\mathcal M\}.
+\]
+For $x\in P(G)$, let $H(x)$ be the largest entropy of a random
+perfect matching with edge probabilities $x_e$. Explicitly,
+\[
+ H(x)=\max_p\left\{-\sum_{M\in\mathcal M}p_M\log p_M:
+               \sum_{M\in\mathcal M}p_M\mathbf 1_M=x\right\},
+\]
+where $p$ ranges over probability vectors on $\mathcal M$.
+Use natural logarithms and $0\log0=0$. Define
+\[
+ F(x)=-\sum_e x_e\log x_e,\qquad
+ B(x)=-\sum_e(1-x_e)\log(1-x_e).
+\]
+
+\task Prove the pointwise inequalities
+\[
+ F(x)-\left(2-\frac2m\right)B(x)\le H(x)\le F(x).
+\]
+The result must include boundary points of $P(G)$ and graphs that
+are disconnected or contain odd cycles.
+\end{document}

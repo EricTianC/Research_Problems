@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Linear-Variance-of-the-Random-3-SAT-Hitting-Time-October-5-2026/linear-variance-of-the-random-3-sat-hitting-time.pdf}
+\begin{document}
+\sheet{21}{Random Constraints}{235}{Fluctuations of the random 3-SAT hitting time}
+Fix $n\ge3$ Boolean variables $x_1,\ldots,x_n$. To sample one clause,
+choose a uniformly random three-element subset of the variables.
+Independently negate each chosen variable with probability $1/2$ and
+take the disjunction of the three resulting literals.
+
+Let $C_1,C_2,\ldots$ be independent samples from this law. In
+particular, a clause may occur more than once. Form a growing sequence
+of formulas
+\[
+ F_0=\mathrm{true},\qquad F_m=C_1\land\cdots\land C_m.
+\]
+Let $H_n$ be the first time no assignment satisfies all the clauses,
+\[
+ H_n=\min\{m\ge1:F_m\text{ is unsatisfiable}\}.
+\]
+
+\task Determine the order of the fluctuations of $H_n$ about its
+own mean. Prove that there are absolute constants $c,C>0$ and $n_0$
+such that
+\[
+ cn\le \operatorname{Var}(H_n)\le Cn
+ \quad\text{for all }n\ge n_0.
+\]
+The estimate concerns the hitting time in a single growing sequence
+of clauses. No formula for the limiting threshold density is assumed.
+\end{document}

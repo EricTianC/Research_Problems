@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026/paper.pdf}
+\begin{document}
+\sheet{25}{Statistical Mechanics}{215}{Correlation decay in the planar O(n) model}
+Let $n\ge3$ be an integer. On a finite subgraph $G=(V,E)$ of the
+nearest-neighbor square lattice $\Z^2$, assign each vertex $x$ a unit
+spin $\sigma_x\in S^{n-1}\subset\R^n$. Give each edge $e$ a
+ferromagnetic coupling $0\le b_e\le\beta$ for a fixed $0<\beta<\infty$.
+
+Write $\omega$ for normalized rotation-invariant measure on $S^{n-1}$.
+With free boundary conditions and zero external field, the Gibbs law is
+\[
+ \dd\mu_{G,b}(\sigma)=\frac{1}{Z_{G,b}}
+ \exp\left(\sum_{\{x,y\}\in E} b_{\{x,y\}}\,
+                 \sigma_x\cdot\sigma_y\right)
+ \prod_{x\in V}\dd\omega(\sigma_x),
+\]
+where $Z_{G,b}$ is the normalizing constant. Denote expectation under
+this law by $\langle\,\cdot\,\rangle_{G,b}$.
+
+\task Prove that for every such $n$ and $\beta$ there exist
+$A<\infty$ and $m>0$ such that
+\[
+ 0\le\langle\sigma_x\cdot\sigma_y\rangle_{G,b}
+       \le A\exp(-m\|x-y\|_2)
+\]
+for all $x,y\in V$. The constants may depend only on $n$ and $\beta$.
+In particular, they must work for all finite shapes and all allowed
+couplings at any fixed positive temperature.
+\end{document}

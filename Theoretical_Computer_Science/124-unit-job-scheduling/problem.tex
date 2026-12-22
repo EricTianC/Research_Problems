@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/A-polynomial-time-algorithm-for-three-machine-unit-job-scheduling-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{28}{Scheduling}{124}{Unit jobs on three identical machines}
+An instance consists of an explicitly listed directed acyclic graph
+$G=(V,E)$ on $n\ge1$ jobs. Each job runs without interruption on one
+of three identical machines for one unit of time. A directed edge
+$u\to v$ requires $u$ to finish before $v$ starts.
+
+For a deadline $T\in\{1,\ldots,n\}$, a schedule is a map
+$\tau:V\to\{1,\ldots,T\}$ satisfying
+\[
+ \begin{aligned}
+ \tau(u)&<\tau(v) &&\text{for all }(u,v)\in E,\\
+ |\{v:\tau(v)=t\}|&\le3 &&\text{for }1\le t\le T.
+ \end{aligned}
+\]
+Here $\tau(v)$ is the time slot occupied by job $v$. An idle machine
+is allowed in any slot.
+
+\task Give a deterministic polynomial-time algorithm that decides
+whether the deadline is feasible and constructs a schedule when one
+exists. Use it to find a schedule of minimum makespan
+\[
+ T^*(G)=\min_\tau\max_{v\in V}\tau(v).
+\]
+The running-time bound must hold for arbitrary precedence graphs,
+without bounds on their width, height or vertex degrees.
+\end{document}

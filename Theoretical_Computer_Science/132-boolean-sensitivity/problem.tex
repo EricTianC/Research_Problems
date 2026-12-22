@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/A-superquadratic-separation-between-sensitivity-and-block-sensitivity-September-25-2026/paper.pdf}
+\begin{document}
+\sheet{22}{Boolean Functions}{132}{Sensitivity and block sensitivity}
+For $n\ge 1$, let $f:\{0,1\}^n\to\{0,1\}$ be a nonconstant total
+Boolean function. Given $x\in\{0,1\}^n$ and a set $B\subseteq[n]$,
+write $x^B$ for the input obtained by flipping precisely the bits in $B$.
+Call $B$ sensitive at $x$ if $f(x^B)\ne f(x)$.
+
+The sensitivity at $x$ counts sensitive singletons,
+\[
+ s(f,x)=\big|\{i\in[n]: f(x^{\{i\}})\ne f(x)\}\big|.
+\]
+The block sensitivity $bs(f,x)$ is the largest number of pairwise
+disjoint sensitive sets at $x$. Each set is tested starting from the
+same input $x$.
+
+Define the two global parameters separately,
+\[
+ s(f)=\max_x s(f,x),\qquad bs(f)=\max_x bs(f,x).
+\]
+The two maxima may occur at different inputs.
+
+\task Is there an absolute constant $C$ such that
+\[
+ bs(f)\le C\,s(f)^2
+\]
+for every $n$ and every such $f$? Establish the bound or construct a
+family for which the ratio $bs(f)/s(f)^2$ is unbounded.
+\end{document}

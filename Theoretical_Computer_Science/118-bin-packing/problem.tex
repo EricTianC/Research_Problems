@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{../../layout.tex}
+\def\revision{adc7f1241b42e322a6451854ab7e4b4c146bf78a}
+\def\paperpath{preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf}
+\begin{document}
+\sheet{30}{Combinatorial Optimization}{118}{The additive gap in bin packing}
+An instance $I$ consists of finitely many rational item sizes in
+$(1/6,1]$. Each item must be assigned to a unit-capacity bin. Write
+$\operatorname{OPT}(I)$ for the minimum number of bins.
+
+Let $S$ be the set of distinct sizes and let $n_s$ count the items of
+size $s$. A bin configuration is a vector
+\[
+ a\in\mathcal C=\Big\{a\in\Z_{\ge0}^{S}:
+                 \sum_{s\in S}s a_s\le1\Big\}.
+\]
+A configuration may repeat a size up to the capacity limit, even if
+that many items of the size are unavailable. Define the relaxation
+\[
+ \begin{aligned}
+ \operatorname{LP}(I)=\min\ &\sum_{a\in\mathcal C}z_a\\
+ \text{subject to }&
+ \sum_{a\in\mathcal C}a_s z_a\ge n_s\quad(s\in S),\qquad z_a\ge0.
+ \end{aligned}
+\]
+
+\task Is the additive gap $\operatorname{OPT}(I)-\lceil\operatorname{LP}(I)\rceil$
+bounded by a universal constant? Settle the question under the size
+restriction above. If the gap can be arbitrarily large, determine
+whether this remains true when the fractional optimum is an integer.
+\end{document}
